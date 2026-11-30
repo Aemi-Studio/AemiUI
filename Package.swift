@@ -10,13 +10,13 @@ let package = Package(
     .library(name: "AemiUI", targets: ["AemiUICompatibility"])
   ],
   dependencies: [
-    .package(url: "https://github.com/Aemi-Studio/aemi.git", revision: "7aca98cb8cccc833cbfd19f0fee50d29c69df163")
+    .package(url: "https://github.com/g-cqd/AemiLegacy.git", revision: "076556ad9ff6da80f3d71a1a1a3d4d6591ba7dd9")
   ],
   targets: [
     .target(
       name: "AemiUICompatibility",
       dependencies: [
-        .product(name: "AemiUI", package: "aemi")
+        .product(name: "AemiUI", package: "AemiLegacy")
       ]
     ),
     .testTarget(
